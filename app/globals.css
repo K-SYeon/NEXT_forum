@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* home */
+.info {
+  width: 400px;
+  /* height: 150px; */
+  line-height: 40px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  /* animation: ; */
+  animation: twinkle 5s infinite;
+  border-radius: 30px;
+  background: rgb(92, 92, 228);
+  text-align: center;
+  color: #fff;
+  padding: 10px;
+}
+
+@keyframes twinkle {
+  0% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+
+
+
+/* layout */
+.navbar {
+  background: white;
+  padding: 20px;
+}
+
+.navbar a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.logo {
+  font-weight: bold;
+  color: rgb(92, 92, 228) !important;
+}
+
+.signup {
+  border: 1px solid #6e6e6e;
+  padding: 2px 4px;
+  font-size: 13px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-left: 10px;
+  margin-right: 0 !important;
+  background: #eee;
+}
+
+.signup:hover {
+  background: #e7e7e7;
+}
+
+
+
+/* list */
+.list-bg {
+    background: rgb(249, 250, 255);
+    padding: 10px;
+    /* position: relative; */
+}
+
+.list-item {
+    display: block;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 5px;
+    box-shadow: rgb(224, 224, 224) 0px 2px 4px 0px;
+    opacity: 1;
+    transition: opacity 1s;
+}
+
+.list-item:last-child {
+  margin-bottom: 0;
+}
+
+.list-item Link {
+    text-decoration: none;
+    color: #000;
+}
+
+.list-item h4 {
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.list-item p {
+    color: grey;
+    margin : 5px 0px;
+}
+
+.list-item .submenu {
+  float: right;
+}
+
+.list-item .edit_item {
+  margin-right: 10px;
+}
+
+.list-item .delete_item {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.newBtn {
+  border: 1px solid;
+  padding: 3px;
+  position: relative;
+  /* bottom: -40px; */
+  margin-top: 10px;
+  display: inline-block;
+}
+
+
+
+/* detail */
+.detail_box {
+  background-color: rgb(236, 236, 236);
+  padding: 20px 10px;
+}
+
+.detail_box h4 {
+  margin-top: 0;
+}
+
+.detail_box h4:first-child {
+  border-bottom: 1px dotted;
+  padding-bottom: 10px;
+}
+
+.post_image img {
+  width: 300px;
+  height: 300px;
+}
+
+
+
+/* write */
+.p-20 {
+  padding: 20px;
+}
+
+.p-20 input {
+    box-sizing: border-box;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding: 10px;
+    display: block;
+}
+
+.p-20 button {
+  padding: 10px 15px;
+  background: lightgray;
+  border: none;
+  border-radius: 5px;
+}
+
+
+
+/* comment */
+.comment {
+    margin: 0;
+    padding: 10px 0;
+    margin: 0;
+    box-sizing: content-box ;
+    border-bottom: 1px dotted;
+}
+
+.comment span {
+    display: inline-block;
+    cursor: pointer;
+}
+
+
+
+/* dark mode */
+.screenmode {
+  margin-left: 10px;
+}
+
+.dark {
+  background-color: #3f3e3e;
+}
+
+.dark .navbar {
+  background: #3f3e3e;
+}
+
+/* .dark .navbar a,
+.dark span:not(.like),
+.dark button,
+.dark p {
+  color: #fff;
+} */
+
+.dark button,
+.dark .signup {
+  background: gray;
+}
+
+.dark .signup:hover {
+  color: #000;
+}
+
+.dark .detail_box,
+.dark .list-bg,
+.dark .list-bg .list-item {
+  background-color: rgb(111 111 112);
+}
+
+.dark .list-bg .list-item {
+  box-shadow: rgb(81 80 80) 0px 2px 4px 0px;
+}
+
+.dark .list-item p {
+  color: black;
+}
+
+.dark hr {
+  border-color: black;
+}

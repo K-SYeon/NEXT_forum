@@ -39,7 +39,7 @@ export default function Sign() {
             <form onSubmit={handleSubmit}>
                 <input name="id" placeholder="아이디"/>
                 <input name="pw" placeholder="비밀번호" type="password"/>
-                <button type="submit">버튼</button>
+                <button type="submit">생성</button>
             </form>
         </div>
     )

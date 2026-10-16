@@ -5,7 +5,7 @@ export default async function handler(req, res){
   aws.config.update({ 
     accessKeyId: process.env.ACCESS_KEY, 
     secretAccessKey: process.env.SECRET_KEY,
-    region: 'eu-north-1',
+    region: 'ap-northeast-2',
     signatureVersion: 'v4',
   })
 

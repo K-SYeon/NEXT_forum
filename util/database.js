@@ -1,6 +1,6 @@
 import { MongoClient } from 'mongodb';
 
-const url = '***REMOVED_MONGODB_URI***';
+const url = process.env.MONGODB_URI;
 const options = { useNewUrlParser: true };
 
 // 전역 클라이언트 캐시

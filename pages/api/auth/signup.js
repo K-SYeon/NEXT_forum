@@ -10,11 +10,12 @@ export default async function handler(req, res) {
             return res.status(200).json("아이디 또는 비밀번호를 입력하세요.")
         }
 
-        if(req.body.id === 'admin' && req.body.pw === 'admin') {
-            req.body.role = 'admin';
-        } else {
+        // 이후 가입한 사람은 normal로
+        // if(req.body.id === 'admin' && req.body.pw === 'admin') {
+            // req.body.role = 'admin';
+        // } else {
             req.body.role = 'normal';
-        }
+        // }
         
         req.body.pw = hash;
             
